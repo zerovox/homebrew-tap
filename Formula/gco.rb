@@ -1,8 +1,8 @@
 class Gco < Formula
   desc "Clone git repositories into a predictable place and cd back to them"
   homepage "https://github.com/zerovox/gco"
-  url "https://github.com/zerovox/gco/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "51ea55b7cb119bce223305ece13d5b448ae5069eae674bc47e95a1081c03e8ef"
+  url "https://github.com/zerovox/gco/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "721d7c9945c54e2086a076809a1b08199732cbb5b65132624bb94acb5daaa332"
   license "MIT"
 
   depends_on "go" => :build
